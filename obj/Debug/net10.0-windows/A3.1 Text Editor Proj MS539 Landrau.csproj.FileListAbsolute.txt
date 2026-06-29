@@ -1,0 +1,18 @@
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\bin\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.exe
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\bin\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.deps.json
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\bin\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.runtimeconfig.json
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\bin\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.dll
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\bin\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.pdb
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3._1_Text_Editor_Proj_MS539_Landrau.FrmMain.resources
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3._1_Text_Editor_Proj_MS539_Landrau.Properties.Resources.resources
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.csproj.GenerateResource.cache
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.AssemblyInfoInputs.cache
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.AssemblyInfo.cs
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.csproj.CoreCompileInputs.cache
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.dll
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\refint\A3.1 Text Editor Proj MS539 Landrau.dll
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.pdb
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3.1 Text Editor Proj MS539 Landrau.genruntimeconfig.cache
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\ref\A3.1 Text Editor Proj MS539 Landrau.dll
+C:\Users\Jay\source\repos\A3.1 Text Editor Proj MS539 Landrau\obj\Debug\net10.0-windows\A3._1_Text_Editor_Proj_MS539_Landrau.Form1.resources
